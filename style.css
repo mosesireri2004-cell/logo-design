@@ -1,0 +1,218 @@
+:root {
+    --blue: #4c88f5;
+    --red: #dd5144;
+    --yellow: #ffcd46;
+    --green: #1da462;
+}
+
+.chrome {
+    position: relative;
+    border: none;
+    height: 210px;
+    width: 210px;
+    margin: auto;
+    /*top: 30vh;*/
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.circle {
+    position: absolute;
+    height: 104px;
+    width: 104px;
+    background: rgb(216, 216, 216);
+    border-radius: 50%;
+    margin-left: -50px;
+    margin-top: -50px;
+    top: 50%;
+    left: 50%;
+}
+
+.blue {
+    position: absolute;
+    height: 86px;
+    width: 86px;
+    background: var(--blue);
+    border-radius: 50%;
+    margin-left: -43px;
+    margin-top: -43px;
+    top: 50%;
+    left: 50%;
+}
+
+.red {
+    width: 200px;
+    height: 60px;
+    background: var(--red);
+    position: absolute;
+    top: 0;
+    left: 34px;
+}
+
+.red::after {
+    content: "";
+    width: 200px;
+    height: 60px;
+    background: var(--red);
+    position: absolute;
+    top: 0;
+    left: -91px;
+    transform: rotate(60deg);
+}
+
+.yellow {
+    width: 200px;
+    height: 60px;
+    background: var(--yellow);
+    position: absolute;
+    top: 131px;
+    left: 60px;
+    transform: rotate(120deg);
+}
+
+.yellow::after {
+    content: "";
+    width: 200px;
+    height: 60px;
+    background: var(--yellow);
+    position: absolute;
+    top: 0;
+    left: -88px;
+    transform: rotate(60deg);
+}
+
+.green {
+    width: 200px;
+    height: 60px;
+    background: var(--green);
+    position: absolute;
+    top: 88px;
+    left: -75px;
+    transform: rotate(-120deg);
+}
+
+
+.green::after {
+    content: "";
+    width: 200px;
+    height: 60px;
+    background: var(--green);
+    position: absolute;
+    top: 0;
+    left: -91px;
+    transform: rotate(60deg);
+}
+body {
+    display: grid;
+    place-items: center;
+    background: white;
+    padding: 10rem;
+    gap: 50px;
+}
+
+.Netflix:hover {
+    background: white;
+    box-shadow: 0  10px 30px blue;
+} 
+
+.Chrome:hover {
+    background: white;
+    box-shadow: 0 10px 30px red;
+}
+
+body:hover {
+    background: black;
+}
+
+.card {
+    width: 200px;
+    background-color: black;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 2px 100px black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: glow 2s infinite;
+}
+
+.netflix {
+    height: 15rem;
+    width: 3rem;
+    border-left: 3rem solid red;
+    border-right: 3rem solid red;
+    position: relative;
+}
+
+.netflix::before {
+    display: block;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: red;
+    transform: skewX(21.5deg);
+    box-shadow: 0 0 30px;
+}
+
+.netflix::after {
+    content: "";
+    display: block;
+    width: 15rem;
+    height: 2rem;
+    position: absolute;
+    left: -200%;
+    top: 98%;
+    background: black;
+    border-radius: 50%;
+}
+
+.netflix:hover::after {
+    background: white;
+}
+
+button {
+    padding: 20px 30px;
+    width: 300px;
+    cursor: pointer;
+    font-size: 30px;
+    text-transform: uppercase;
+    color: purple;
+    font-weight: 900;
+    border: 4px solid purple;
+    border-radius: 10px;
+}
+
+button:hover {
+    transform: scale(1.2);
+    background: linear-gradient(39deg, yellow, red, green);
+    color: white;
+}
+
+h1 {
+    font-family: sans-serif;
+    color: white;
+    background: linear-gradient(90deg,
+    #ff004d,
+    #ff7300,
+    #ffd500,
+    #00c853,
+    #00b0ff,
+    #6a00ff,
+    #ff00d4,
+    #ff004d
+    );
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    padding: 20px;
+    border-radius: 7px;
+    font-size: 36px;
+    animation: hue 3s linear infinite;
+}
+
+@keyframes hue {
+    0% {
+        background-position: 200% 0;
+    }
+}
